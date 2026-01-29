@@ -3,9 +3,10 @@
 This repository contains code and notebooks for my MS thesis on spectroscopic sensor data fusion to improve soil nutrient prediction using Visible and Near-Infrared (VisNIR), Mid-Infrared (MIR), and X-ray Fluorescence (XRF) data.
 
 ## At a glance
-- Parallel processing: Some experiments use MPI parallel runs via `mpi4py` to speed up repeated splits and multiple fusion configurations.
-- Compute environment: Large experimental runs were executed on the University of Nebraska-Lincoln Holland Computing Center (HCC).
-- Data: Raw data are not included. Data requests should be emailed to Dr. Yufeng Ge (yge2@unl.edu).
+- **HPC + parallel runs:** Some experiments use MPI parallel processing (`mpi4py`) to speed up repeated splits and multiple fusion configurations.
+- **Where it was run:** Large runs were executed on the University of Nebraska-Lincoln Holland Computing Center (HCC).
+- **Data access:** Raw data are not included. Request access by emailing Dr. Yufeng Ge (yge2@unl.edu).
+
 
 ## Project summary
 Targets:
@@ -29,7 +30,6 @@ This thesis evaluates five fusion approaches:
 ## Repository layout
 - `scripts/`: main Python scripts for the five fusion approaches
 - `notebooks/`: supporting notebooks (autoencoder fusion and statistics/plots)
-- `config/`: configuration templates (paths and run settings)
 - `data/`: not included in this repo (see Data access)
 - `results/`: output tables and figures
 
@@ -110,9 +110,6 @@ Train/test splitting typically uses `train_test_split(..., random_state=iteratio
 ## Acknowledgements
 Computational resources and support were provided by the University of Nebraska-Lincoln Holland Computing Center (HCC):
 https://hcc.unl.edu/
-
-
-## Citation
 
 ## Citation
 Please cite the thesis (not this repository):
