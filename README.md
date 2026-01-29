@@ -134,8 +134,12 @@ https://hcc.unl.edu/
 
 ## Citation
 
-If you use this repository, please cite the thesis.
+## Citation
+Please cite the thesis (not this repository):
+
 Ghimire, B. (2023). Spectroscopic sensor data fusion to improve the prediction of soil nutrient contents (Master’s thesis, University of Nebraska-Lincoln). DigitalCommons@University of Nebraska-Lincoln. https://digitalcommons.unl.edu/biosysengdiss/139/
+
+A machine-readable citation is also provided in `CITATION.cff`.
 
 
 
