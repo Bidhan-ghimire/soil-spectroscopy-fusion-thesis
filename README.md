@@ -107,9 +107,6 @@ Common preprocessing steps used in the scripts include:
 
 Train/test splitting typically uses `train_test_split(..., random_state=iteration)` for repeated runs.
 
-## Acknowledgements
-Computational resources and support were provided by the University of Nebraska-Lincoln Holland Computing Center (HCC):
-https://hcc.unl.edu/
 
 ## Citation
 Please cite the thesis (not this repository):
