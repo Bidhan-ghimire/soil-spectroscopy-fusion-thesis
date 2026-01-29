@@ -2,6 +2,27 @@
 
 This repository contains code and notebooks for my MS thesis on spectroscopic sensor data fusion to improve soil nutrient prediction using Visible and Near-Infrared (VisNIR), Mid-Infrared (MIR), and X-ray Fluorescence (XRF) data.
 
+## At a glance
+- Parallel processing: Some experiments use MPI parallel runs via `mpi4py` to speed up repeated splits and multiple fusion configurations.
+- Compute environment: Large experimental runs were executed on the University of Nebraska-Lincoln Holland Computing Center (HCC).
+- Data: Raw data are not included. Data requests should be emailed to Dr. Yufeng Ge (yge2@unl.edu).
+
+## Table of contents
+- Project summary
+- Fusion methods implemented
+- Abstract
+- Repository layout
+- Data access
+- Expected data folder structure
+- Installation
+- Running the code
+- Parallel processing (MPI)
+- Compute environment (UNL HCC)
+- Results
+- Reproducibility notes
+- Acknowledgements
+- Citation
+
 ## Project summary
 Targets:
 - Primary nutrients: Nitrogen (N), Phosphorus (P), Potassium (K)
@@ -12,7 +33,8 @@ Evaluation:
 - PLSR-based modeling with cross-validation for component selection (in applicable scripts)
 - Metrics reported include R², RMSE, RPIQ, and bias (some scripts also compute CCC)
 
-## Fusion methods implemented (5 approaches)
+## Fusion methods implemented
+This thesis evaluates five fusion approaches:
 1. Low-level fusion: feature concatenation
 2. Mid-level fusion: PCA feature extraction + modeling
 3. Mid-level fusion: PLSR feature extraction + modeling
@@ -39,7 +61,6 @@ To request access to the dataset(s), please email:
 Dr. Yufeng Ge  
 yge2@unl.edu
 
-
 ## Expected data folder structure
 After you obtain the data, place files like this:
 
@@ -56,15 +77,16 @@ After you obtain the data, place files like this:
 Recommended: Python 3.9+.
 
 Install dependencies:
+
 ```bash
 pip install -r requirements.txt
 ```
 
+
 Notes:
+- Some scripts use `mpi4py` for MPI parallel runs.
+- The autoencoder notebook may require TensorFlow.
 
-Some scripts use mpi4py for MPI parallel runs.
-
-The autoencoder notebook may require TensorFlow.
 
 ## Running the code
 
@@ -74,17 +96,13 @@ python scripts/01_low_level_fusion.py
 ```
 
 ## Parallel processing (MPI)
-
 Some experiments include a large number of independent runs, for example:
-
-repeated random train/test splits
-
-multiple sensor-group fusion configurations
-
-cross-validation inside PLSR to select the number of components
-
+- repeated random train/test splits
+- multiple sensor-group fusion configurations
+- cross-validation inside PLSR to select the number of components
 These runs are independent and can be parallelized efficiently. MPI (via mpi4py) is used in some scripts to distribute independent tasks across multiple processes.
 
+Example MPI command:
 ```bash
 mpirun -n 24 python scripts/05_high_level_gr_avg.py
 
@@ -99,30 +117,20 @@ https://hcc.unl.edu/
 Running the full set of splits and fusion configurations on a local machine may take substantially longer.
 
 ## Reproducibility notes
-
 Common preprocessing steps used in the scripts include:
+- converting values to numeric
+- setting negative values to 0
+- filling missing values with 0
+- dropping columns that are entirely zero
+- aligning all sensor tables by `Lab_ID`
+- optional spectral averaging (binning) for VisNIR and MIR
 
-converting values to numeric
-
-setting negative values to 0
-
-filling missing values with 0
-
-dropping columns that are entirely zero
-
-aligning all sensor tables by Lab_ID
-
-optional spectral averaging (binning) for VisNIR and MIR
-
-Train/test splitting typically uses train_test_split(..., random_state=iteration) for repeated runs.
+Train/test splitting typically uses `train_test_split(..., random_state=iteration)` for repeated runs.
 
 ## Acknowledgements
-
 Computational resources and support were provided by the University of Nebraska-Lincoln Holland Computing Center (HCC):
-
 https://hcc.unl.edu/
 
-I am grateful for the HPC environment and support that enabled large-scale experiments for this thesis, including MPI-based parallel runs.
 
 ## Citation
 
