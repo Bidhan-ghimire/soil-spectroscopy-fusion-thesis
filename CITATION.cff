@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Soil spectroscopy sensor fusion thesis code (supporting repository)"
+message: "If you use this repository, please cite the Master's thesis in the preferred-citation section (not the repository)."
+type: software
+
+authors:
+  - family-names: Ghimire
+    given-names: Bidhan
+
+repository-code: "https://github.com/Bidhan-ghimire/soil-spectroscopy-fusion-thesis"
+url: "https://github.com/Bidhan-ghimire/soil-spectroscopy-fusion-thesis"
+
+preferred-citation:
+  type: thesis
+  authors:
+    - family-names: Ghimire
+      given-names: Bidhan
+  title: "Spectroscopic sensor data fusion to improve the prediction of soil nutrient contents"
+  year: 2023
+  institution: "University of Nebraska-Lincoln"
+  publisher: "DigitalCommons@University of Nebraska-Lincoln"
+  url: "https://digitalcommons.unl.edu/biosysengdiss/139/"
