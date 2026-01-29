@@ -7,22 +7,6 @@ This repository contains code and notebooks for my MS thesis on spectroscopic se
 - Compute environment: Large experimental runs were executed on the University of Nebraska-Lincoln Holland Computing Center (HCC).
 - Data: Raw data are not included. Data requests should be emailed to Dr. Yufeng Ge (yge2@unl.edu).
 
-## Table of contents
-- Project summary
-- Fusion methods implemented
-- Abstract
-- Repository layout
-- Data access
-- Expected data folder structure
-- Installation
-- Running the code
-- Parallel processing (MPI)
-- Compute environment (UNL HCC)
-- Results
-- Reproducibility notes
-- Acknowledgements
-- Citation
-
 ## Project summary
 Targets:
 - Primary nutrients: Nitrogen (N), Phosphorus (P), Potassium (K)
