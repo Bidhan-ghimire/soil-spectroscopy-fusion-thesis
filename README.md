@@ -39,13 +39,6 @@ To request access to the dataset(s), please email:
 Dr. Yufeng Ge  
 yge2@unl.edu
 
-Suggested email subject:
-- Request for soil spectroscopy fusion thesis data
-
-In your message, include:
-- your name and affiliation
-- intended use
-- which datasets you need (VisNIR, MIR, XRF, Labdata)
 
 ## Expected data folder structure
 After you obtain the data, place files like this:
