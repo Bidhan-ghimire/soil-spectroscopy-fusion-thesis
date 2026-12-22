@@ -3,6 +3,7 @@
 [![GitHub clones since tracking began](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/soil-spectroscopy-fusion-thesis/clones.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/soil-spectroscopy-fusion-thesis)
 [![Unique cloners over 14 days](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/soil-spectroscopy-fusion-thesis/cloners.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/soil-spectroscopy-fusion-thesis)
 [![Repository views since tracking began](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/soil-spectroscopy-fusion-thesis/views.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/soil-spectroscopy-fusion-thesis)
+[![I used this research](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/soil-spectroscopy-fusion-thesis/used.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/issues/1#issuecomment-7968587262 "Add a public thumbs-up reaction to this project's comment")
 
 This repository contains code and notebooks for my MS thesis on spectroscopic sensor data fusion to improve soil nutrient prediction using Visible and Near-Infrared (VisNIR), Mid-Infrared (MIR), and X-ray Fluorescence (XRF) data.
 
